@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Shuvidha Seva</title>
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: 'var(--primary-color)',
+                        secondary: 'var(--secondary-color)',
+                        textColor: 'var(--text-color)',
+                        lightText: 'var(--light-text)',
+                        borderColor: 'var(--border-color)',
+                        white: 'var(--white)',
+                        danger: 'var(--danger)',
+                        success: 'var(--success)',
+                        blueAction: 'var(--blue-action)',
+                        secondaryAccent: 'var(--secondary-accent)',
+                    },
+                    backgroundImage: {
+                        'primary-gradient': 'var(--primary-gradient)',
+                    },
+                    animation: {
+                        'fade-in': 'fadeIn 0.5s ease-out',
+                    },
+                    keyframes: {
+                        fadeIn: {
+                            '0%': { opacity: '0', transform: 'translateY(20px)' },
+                            '100%': { opacity: '1', transform: 'translateY(0)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        :root {
+            /* --- DEEP PURPLE SCHEME --- */
+            --primary-color: #673AB7; /* Deep Purple */ 
+            --primary-gradient: linear-gradient(135deg, #7E57C2 0%, #512DA8 100%); /* Light Purple to Dark Purple */
+            
+            --secondary-color: #f8f9fa; /* Soft Grey Background */
+            --text-color: #212529; /* Dark text */
+            --light-text: #6c757d; /* Light text */
+            --border-color: #ced4da;
+            --white: #ffffff;
+            --danger: #D84315; /* Darker Red/Orange for strong alerts/active heart */
+            --success: #00b894; /* Cyan/Teal for success */
+            --blue-action: #E91E63; /* Deep Pink/Magenta */ 
+            --secondary-accent: #E91E63; /* Deep Pink/Magenta */ 
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #dfe6e9;
+            color: var(--text-color);
+        }
+
+        #root {
+            display: flex; 
+            justify-content: center; 
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Styles previously in .mobile-container, now in App.tsx */
+        /* Styles previously in .page, now in PageContainer.tsx */
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/"
+  }
+}
+</script>
+</head>
+<body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>

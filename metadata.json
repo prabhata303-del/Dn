@@ -1,0 +1,5 @@
+{
+  "name": "Shuvidha Seva",
+  "description": "A React web application for Shuvidha Seva, providing food and grocery delivery services with user authentication, cart, wishlist, order tracking, and profile management.",
+  "requestFramePermissions": []
+}
